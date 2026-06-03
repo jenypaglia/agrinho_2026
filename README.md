@@ -71,6 +71,7 @@ Estas empresas são reconhecidas por investimentos em inovação, tecnologia e s
 * JavaScript
 * Google Fonts
 * Font Awesome
+* Chat GPT
 
 ---
 
