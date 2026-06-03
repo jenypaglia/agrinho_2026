@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte e Sustentabilidade</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Agro Forte & Sustentabilidade</h1>
+            <p>Produzir hoje pensando no amanhã.</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#agro">Agro</a>
+        <a href="#sustentabilidade">Sustentabilidade</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#importancia">Importância</a>
+        <a href="#contato">Participação</a>
+    </nav>
+
+    <section id="banner">
+        <div class="banner-texto">
+            <h2>O futuro da agricultura depende das escolhas que fazemos hoje.</h2>
+            <button onclick="mostrarMensagem()">Saiba Mais</button>
+        </div>
+    </section>
+
+    <main>
+
+        <section id="agro">
+            <h2>O Agro Forte</h2>
+
+            <p>
+                O agronegócio é um dos principais motores da economia mundial e,
+                especialmente, do Brasil. O setor é responsável pela produção de
+                alimentos, fibras, energia renovável e matérias-primas utilizadas
+                em diversos segmentos industriais.
+            </p>
+
+            <p>
+                O conceito de "Agro Forte" representa uma agricultura moderna,
+                tecnológica e eficiente, capaz de aumentar a produtividade sem
+                comprometer os recursos naturais. O uso de máquinas inteligentes,
+                agricultura de precisão, drones, sensores climáticos e análise de
+                dados permite que os produtores utilizem menos insumos e obtenham
+                melhores resultados.
+            </p>
+        </section>
+
+        <section id="sustentabilidade">
+            <h2>Sustentabilidade no Campo</h2>
+
+            <p>
+                A sustentabilidade agrícola busca equilibrar produção, preservação
+                ambiental e desenvolvimento social. O objetivo é garantir que as
+                futuras gerações também tenham acesso aos recursos naturais
+                necessários para produzir alimentos.
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>🌱 Conservação do Solo</h3>
+                    <p>
+                        Técnicas como plantio direto e rotação de culturas ajudam
+                        a preservar a fertilidade do solo.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>💧 Uso Inteligente da Água</h3>
+                    <p>
+                        Sistemas modernos de irrigação reduzem desperdícios e
+                        aumentam a eficiência hídrica.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🌳 Preservação Ambiental</h3>
+                    <p>
+                        A manutenção de áreas de preservação contribui para a
+                        biodiversidade e equilíbrio climático.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="empresas">
+            <h2>Empresas Referência no Setor</h2>
+
+            <div class="empresa">
+                <h3>Bayer</h3>
+                <p>
+                    Desenvolve soluções voltadas para agricultura sustentável,
+                    inovação genética e proteção de cultivos.
+                </p>
+            </div>
+
+            <div class="empresa">
+                <h3>John Deere</h3>
+                <p>
+                    Reconhecida mundialmente pela fabricação de máquinas agrícolas
+                    de alta tecnologia e agricultura de precisão.
+                </p>
+            </div>
+
+            <div class="empresa">
+                <h3>Syngenta</h3>
+                <p>
+                    Atua na pesquisa e desenvolvimento de tecnologias para aumento
+                    da produtividade agrícola com responsabilidade ambiental.
+                </p>
+            </div>
+
+            <div class="empresa">
+                <h3>Embrapa</h3>
+                <p>
+                    Instituição brasileira responsável por pesquisas que
+                    revolucionaram a agricultura tropical sustentável.
+                </p>
+            </div>
+        </section>
+
+        <section id="importancia">
+            <h2>Por Que a Sustentabilidade é Importante Para Nós?</h2>
+
+            <p>
+                A sustentabilidade agrícola impacta diretamente a qualidade de vida
+                da população. Ela garante alimentos seguros, preserva recursos
+                naturais, reduz impactos ambientais e fortalece a economia.
+            </p>
+
+            <p>
+                Quando práticas sustentáveis são adotadas, há redução da emissão
+                de gases de efeito estufa, melhor aproveitamento da água,
+                conservação da biodiversidade e proteção dos ecossistemas.
+            </p>
+
+            <p>
+                Além disso, consumidores estão cada vez mais conscientes sobre a
+                origem dos alimentos que chegam à mesa. Dessa forma, a agricultura
+                sustentável tornou-se um compromisso coletivo entre produtores,
+                empresas, governos e sociedade.
+            </p>
+        </section>
+
+        <section class="interacao" id="contato">
+            <h2>Qual sua opinião?</h2>
+
+            <p>
+                Você acredita que a tecnologia pode tornar a agricultura ainda mais sustentável?
+            </p>
+
+            <button onclick="votar()">Sim, com certeza!</button>
+
+            <p id="resultado"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Jenyffer Paglia</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
